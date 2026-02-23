@@ -1,0 +1,1 @@
+ESCOLHA: 1 - High reward with reasonable requirements, good ROI.
